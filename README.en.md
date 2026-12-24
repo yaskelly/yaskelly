@@ -180,17 +180,17 @@ Selection updated daily at 11:17 UTC (07:17 in Venezuela), using the channel's p
 
 <!-- YOUTUBE:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=HxsiRIinWjc" title="TPU: Introducción y arquitectura"><img src="https://i.ytimg.com/vi/HxsiRIinWjc/hqdefault.jpg" width="32%" alt="TPU: Introducción y arquitectura" /></a>
 <a href="https://www.youtube.com/watch?v=Zay3fYOvgP8" title="Prorama y Proyecto de Computación Acelerada para IA"><img src="https://i.ytimg.com/vi/Zay3fYOvgP8/hqdefault.jpg" width="32%" alt="Prorama y Proyecto de Computación Acelerada para IA" /></a>
 <a href="https://www.youtube.com/watch?v=aNPq90YhG9Y" title="Fundamentos de Computación Acelerada para IA"><img src="https://i.ytimg.com/vi/aNPq90YhG9Y/hqdefault.jpg" width="32%" alt="Fundamentos de Computación Acelerada para IA" /></a>
-<a href="https://www.youtube.com/watch?v=jihUXbHcd4c" title="Validación y Pruebas de Software | Unitarias, Integración, Caja Negra y Caja Blanca"><img src="https://i.ytimg.com/vi/jihUXbHcd4c/hqdefault.jpg" width="32%" alt="Validación y Pruebas de Software | Unitarias, Integración, Caja Negra y Caja Blanca" /></a>
 </p>
 
 <details>
 <summary>Video titles and dates</summary>
 
+- <a href="https://www.youtube.com/watch?v=HxsiRIinWjc">TPU: Introducción y arquitectura</a> · 2026-12-23
 - <a href="https://www.youtube.com/watch?v=Zay3fYOvgP8">Prorama y Proyecto de Computación Acelerada para IA</a> · 2026-12-19
 - <a href="https://www.youtube.com/watch?v=aNPq90YhG9Y">Fundamentos de Computación Acelerada para IA</a> · 2026-12-18
-- <a href="https://www.youtube.com/watch?v=jihUXbHcd4c">Validación y Pruebas de Software | Unitarias, Integración, Caja Negra y Caja Blanca</a> · 2026-09-04
 
 </details>
 <!-- YOUTUBE:END -->
